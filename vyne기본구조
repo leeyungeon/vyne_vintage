@@ -1,0 +1,55 @@
+vyne-shop/
+├── app/
+│   ├── layout.js
+│   ├── page.js
+│   ├── globals.css
+│   ├── success/
+│   │   └── page.js
+│   └── api/
+│       ├── orders/
+│       │   └── route.js
+│       └── confirm/
+│           └── route.js
+├── lib/
+│   ├── products.js
+│   └── db.js
+├── package.json
+├── .gitignore
+├── .env.example
+└── schema.sqlvyne-shop/
+├── app/
+│   ├── layout.js
+│   ├── page.js
+│   ├── globals.css
+│   ├── success/
+│   │   └── page.js
+│   └── api/
+│       ├── orders/
+│       │   └── route.js
+│       └── confirm/
+│           └── route.js
+├── lib/
+│   ├── products.js
+│   └── db.js
+├── package.json
+├── .gitignore
+├── .env.example
+└── schema.sqlvyne-shop/
+├── app/
+│   ├── layout.js
+│   ├── page.js
+│   ├── globals.css
+│   ├── success/
+│   │   └── page.js
+│   └── api/
+│       ├── orders/
+│       │   └── route.js
+│       └── confirm/
+│           └── route.js
+├── lib/
+│   ├── products.js
+│   └── db.js
+├── package.json
+├── .gitignore
+├── .env.example
+└── schema.sql
